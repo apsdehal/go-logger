@@ -73,10 +73,10 @@ func main () {
 	log2.Error("This is Error!") // output: "This is Error!"
 
 	// Use log levels to set your log priority
-	log2.SetLogLevel(DebugLevel)
+	log2.SetLogLevel(logger.DebugLevel)
 	// This will be printed
 	log2.Debug("This is debug!")
-	log2.SetLogLevel(WarningLevel)
+	log2.SetLogLevel(logger.WarningLevel)
 	// This won't be printed
 	log2.Info("This is an error!")
 }
